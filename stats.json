@@ -1,0 +1,63 @@
+{
+ "2026-12-14": {
+  "msgs": 53,
+  "errors": 8,
+  "premium": 17,
+  "models": {
+   "gpt-6.3-astra": 2,
+   "grok-4.6": 2,
+   "openai/gpt-oss-20b": 9,
+   "gpt-6.1-terra": 1,
+   "gemini-4-argon": 2,
+   "claude-haiku-5-5": 1,
+   "claude-sonnet-5-5": 3,
+   "claude-opus-5-5": 6,
+   "auto": 27
+  },
+  "users": [
+   "113674278209484804571",
+   "108622312970256870289"
+  ]
+ },
+ "2026-12-15": {
+  "msgs": 8,
+  "errors": 0,
+  "premium": 7,
+  "models": {
+   "claude-sonnet-5-5": 3,
+   "claude-opus-5-5": 2,
+   "claude-haiku-5-5": 2,
+   "auto": 1
+  },
+  "users": [
+   "108622312970256870289"
+  ]
+ },
+ "2026-12-16": {
+  "msgs": 7,
+  "errors": 1,
+  "premium": 1,
+  "models": {
+   "openai/gpt-oss-20b": 4,
+   "auto": 2,
+   "claude-haiku-5-5": 1
+  },
+  "users": [
+   "113674278209484804571"
+  ]
+ },
+ "2026-12-18": {
+  "msgs": 28,
+  "errors": 11,
+  "premium": 5,
+  "models": {
+   "claude-haiku-5-5": 3,
+   "openai/gpt-oss-20b": 8,
+   "claude-opus-5-5": 2,
+   "openai/gpt-oss-120b": 15
+  },
+  "users": [
+   "113674278209484804571"
+  ]
+ }
+}

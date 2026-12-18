@@ -1,0 +1,32 @@
+{
+ "113674278209484804571": {
+  "first": 1797258401,
+  "msgs": 87,
+  "day": "2026-12-18",
+  "today": 28,
+  "blocked": false,
+  "last": 1797608164,
+  "name": "Awais Muhammad",
+  "email": "muhammadawaiscom0@gmail.com"
+ },
+ "guest-guest": {
+  "first": 1797262529,
+  "msgs": 0,
+  "day": "2026-12-14",
+  "today": 0,
+  "blocked": true,
+  "last": 1797270500,
+  "name": "Guest",
+  "email": ""
+ },
+ "108622312970256870289": {
+  "first": 1797270543,
+  "msgs": 9,
+  "day": "2026-12-15",
+  "today": 8,
+  "blocked": false,
+  "last": 1797333165,
+  "name": "Awais",
+  "email": "muhammadawaiscom67@gmail.com"
+ }
+}
